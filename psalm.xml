@@ -10,6 +10,7 @@
     <projectFiles>
         <directory name="src"/>
         <directory name="tests"/>
+        <file name="tests/Stub/console"/>
         <ignoreFiles>
             <directory name="vendor"/>
         </ignoreFiles>

@@ -3,7 +3,8 @@
 
 declare(strict_types=1);
 
-use Facile\TerminableLoop\Tests\Stub\StubTerminableCommand;
+namespace Facile\TerminableLoop\Tests\Stub;
+
 use Symfony\Component\Console\Application;
 use Symfony\Component\Console\Input\ArgvInput;
 

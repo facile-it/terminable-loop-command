@@ -29,7 +29,7 @@ class StubTerminableCommand extends AbstractTerminableCommand
         $sleepDuration = $this->getOption($input, 'sleep');
 
         if ($stubDuration !== 0) {
-            $process = new Process(['sleep', $stubDuration]);
+            $process = new Process(['sleep', (string) $stubDuration]);
             $process->run();
         }
 
