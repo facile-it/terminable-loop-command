@@ -56,7 +56,7 @@ abstract class AbstractTerminableCommand extends Command implements SignalableCo
     }
 
     /**
-     * @return list<int>
+     * @return list{15,2}
      */
     public function getSubscribedSignals(): array
     {
